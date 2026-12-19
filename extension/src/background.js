@@ -93,7 +93,7 @@ function resetTabCount(tabId) {
     });
 }
 
-// Debug-only API: unpacked Chrome/Edge, and Firefox only if implemented and enabled.
+// Debug-only API: only available in unpacked Chrome/Edge builds.
 if (chrome.declarativeNetRequest.onRuleMatchedDebug) {
     chrome.declarativeNetRequest.onRuleMatchedDebug.addListener((info) => {
         if (!RULESET_IDS.includes(info.rule.rulesetId)) return;

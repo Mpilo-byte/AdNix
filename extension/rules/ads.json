@@ -19995,8 +19995,8 @@
 {"id":19994,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["kxpkzbjpmkpoq.site"]}},
 {"id":19995,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["kxrquxwodfcne.space"]}},
 {"id":19996,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["kxtsxpdqpksaw.online"]}},
-{"id":19997,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["kxtszslwanvgl.site"]}},
-{"id":19998,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["kxtzixtkfdihg.space"]}},
-{"id":19999,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["kxuingylmnoxo.space"]}},
-{"id":20000,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["kxxyhjamtwozu.space"]}}
+{"id":19997,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["doubleclick.net"]}},
+{"id":19998,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["googlesyndication.com"]}},
+{"id":19999,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["pubmatic.com"]}},
+{"id":20000,"priority":1,"action":{"type":"block"},"condition":{"requestDomains":["rubiconproject.com"]}}
 ]
