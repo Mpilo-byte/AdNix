@@ -13,8 +13,8 @@ AdNix is a browser extension that blocks ads and trackers and hides ad elements 
 
 ## Features
 
-* Block ad requests with 20,000 bundled rules
-* Block tracker requests with 10,000 bundled rules
+* Block ad requests using about 56,000 filters from EasyList
+* Block tracker requests using about 57,000 filters from EasyPrivacy
 * Hide common ad elements with 20 CSS selectors
 * Turn blocking on and off from the popup
 * Allow ads on individual sites
@@ -63,7 +63,7 @@ The current tab reloads after you change a setting. On browser pages such as `ed
 
 1. Open `https://example.com`.
 2. Press `F12` (or `Ctrl+Shift+I`) and select **Console**.
-3. Run `fetch("https://doubleclick.net/test")`.
+3. Run `fetch("https://g.doubleclick.net/test")`.
 
 The request should fail with `ERR_BLOCKED_BY_CLIENT`.
 
@@ -82,7 +82,7 @@ The request should fail with `ERR_BLOCKED_BY_CLIENT`.
 | 2. Network blocking | Ad and tracker rulesets using `declarativeNetRequest` | Done |
 | 3. Cosmetic filtering | Hiding ad elements on pages | Done |
 | 4. Popup UI | On/off switch, per-site allowlist and blocked counters | Done |
-| 5. Blocklist management | Managing and updating the block lists | Not started |
+| 5. Blocklist management | Managing and updating the block lists | Done |
 | 6. Testing and packaging | Wider testing and preparing a release | Not started |
 
 ## Enhancements/Bugs
