@@ -6,7 +6,7 @@
   <a href="extension/manifest.json"><img src="https://img.shields.io/badge/Version-0.1.0-blue?style=flat-square" alt="Version 0.1.0"></a>
   <img src="https://img.shields.io/badge/Manifest-V3-blue?style=flat-square" alt="Manifest V3">
   <a href="#browser-support"><img src="https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-brightgreen?style=flat-square" alt="Tested on Microsoft Edge"></a>
-  <a href="#development-progress"><img src="https://img.shields.io/badge/Status-In%20development-orange?style=flat-square" alt="Status: in development"></a>
+  <a href="#development-progress"><img src="https://img.shields.io/badge/Status-Beta-orange?style=flat-square" alt="Status: beta"></a>
 </p>
 
 AdNix is a browser extension that blocks ads and trackers and hides ad elements on web pages.
@@ -83,7 +83,7 @@ The request should fail with `ERR_BLOCKED_BY_CLIENT`.
 | 3. Cosmetic filtering | Hiding ad elements on pages | Done |
 | 4. Popup UI | On/off switch, per-site allowlist and blocked counters | Done |
 | 5. Blocklist management | Managing and updating the block lists | Done |
-| 6. Testing and packaging | Wider testing and preparing a release | Not started |
+| 6. Testing and packaging | Wider testing and preparing a release | Done |
 
 ## Enhancements/Bugs
 
