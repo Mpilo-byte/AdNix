@@ -28,7 +28,7 @@ AdNix is a browser extension that blocks ads and trackers and hides ad elements 
 | Browser | Status |
 | --- | --- |
 | Microsoft Edge | Tested and working |
-| Google Chrome, Brave, Opera | Not tested |
+| Google Chrome, Brave, Opera | Tested and working |
 | Mozilla Firefox | Not supported (earlier builds were tested on it, but support was removed) |
 | Safari and mobile browsers | Not supported |
 
