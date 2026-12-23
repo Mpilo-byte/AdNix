@@ -9,6 +9,10 @@
   <a href="#development-progress"><img src="https://img.shields.io/badge/Status-Beta-orange?style=flat-square" alt="Status: beta"></a>
 </p>
 
+<p align="center">
+  <img src="extension/icons/adnix-128.png" alt="AdNix logo" width="128" height=128>
+</p>
+
 AdNix is a browser extension that blocks ads and trackers and hides ad elements on web pages.
 
 ## Features
