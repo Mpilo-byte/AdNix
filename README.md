@@ -5,7 +5,7 @@
   <a href="extension/rules/LICENSE.md"><img src="https://img.shields.io/badge/Block%20lists-CC%20BY--SA%203.0-blue?style=flat-square" alt="Block list license: CC BY-SA 3.0"></a>
   <a href="extension/manifest.json"><img src="https://img.shields.io/badge/Version-0.1.0-blue?style=flat-square" alt="Version 0.1.0"></a>
   <img src="https://img.shields.io/badge/Manifest-V3-blue?style=flat-square" alt="Manifest V3">
-  <a href="#browser-support"><img src="https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-brightgreen?style=flat-square" alt="Tested on Microsoft Edge"></a>
+  <a href="#browser-support"><img src="https://img.shields.io/badge/Tested%20on-Chromium%20browsers-brightgreen?style=flat-square" alt="Tested on Microsoft Edge"></a>
   <a href="#development-progress"><img src="https://img.shields.io/badge/Status-Beta-orange?style=flat-square" alt="Status: beta"></a>
 </p>
 
